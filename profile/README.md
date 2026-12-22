@@ -31,56 +31,56 @@ Custom-built, fast, mobile-friendly websites, designed around what each business
 ### QUES Consulting
 A site that explains four consulting services clearly, builds trust through a blog, and guides visitors through a booking flow, with an assistant chat widget.
 `Next.js` · `TypeScript` · `Tailwind CSS` · `Stripe` · `Claude API`
-**[View site](https://ques-consulting.vercel.app/)**
+**[View live site](https://ques-consulting.vercel.app/)**
 
 <img src="../assets/websites/ques-consulting.png" alt="QUES Consulting website homepage in a browser window" width="720">
 
 ### Zoom
-**[View site](https://zoom-11lr.vercel.app/)**
+**[View live site](https://zoom-11lr.vercel.app/)**
 
 <img src="../assets/websites/zoom.png" alt="Zoom website homepage in a browser window" width="720">
 
 ### Happy Client
 A calm, trustworthy clinic website that explains five areas of care and makes it easy to request an appointment, with all text and images managed from one content file.
 `Next.js` · `TypeScript` · `Tailwind CSS`
-**[View site](https://happy-clinics.vercel.app/)**
+**[View live site](https://happy-clinics.vercel.app/)**
 
 <img src="../assets/websites/happy-client.png" alt="Happy Client website homepage in a browser window" width="720">
 
 ### Younghall Beach Co
-**[View site](https://youghall-beach-co.vercel.app/)**
+**[View live site](https://youghall-beach-co.vercel.app/)**
 
 <img src="../assets/websites/younghall-beach-co.png" alt="Younghall Beach Co website homepage in a browser window" width="720">
 
 ### Roofora
-**[View site](https://roofora-rose.vercel.app/)**
+**[View live site](https://roofora-rose.vercel.app/)**
 
 <img src="../assets/websites/roofora.png" alt="Roofora website homepage in a browser window" width="720">
 
 ### Formera
-**[View site](https://formera-sigma.vercel.app/)**
+**[View live site](https://formera-sigma.vercel.app/)**
 
 <img src="../assets/websites/formera.png" alt="Formera website homepage in a browser window" width="720">
 
 ### Autism Inclusive
 A website for three very different audiences (families, educators and community), with a searchable resource library and a workshop programme managed from one place.
 `Next.js` · `TypeScript` · `Tailwind CSS` · `Supabase`
-**[View site](https://autism-inclusive.vercel.app/)**
+**[View live site](https://autism-inclusive.vercel.app/)**
 
 <img src="../assets/websites/autism-inclusive.png" alt="Autism Inclusive website homepage in a browser window" width="720">
 
 ### Sims Solution
-**[View site](https://sims-solutions.vercel.app/)**
+**[View live site](https://sims-solutions.vercel.app/)**
 
 <img src="../assets/websites/sims-solution.png" alt="Sims Solution website homepage in a browser window" width="720">
 
 ### WALKFLOW Website
-**[View site](https://walkflow.tech/)**
+**[View live site](https://walkflow.tech/)**
 
 <img src="../assets/websites/walkflow-website.png" alt="WALKFLOW Website website homepage in a browser window" width="720">
 
 ### R&R Fitness
-**[View site](https://headless-mhinpqrityf-walkflows-1409.wix-site-host.com/)**
+**[View live site](https://headless-mhinpqrityf-walkflows-1409.wix-site-host.com/)**
 
 <img src="../assets/websites/rr-fitness.png" alt="R&R Fitness website homepage in a browser window" width="720">
 
@@ -165,6 +165,8 @@ A private dashboard for leads, clients, projects in phases, payments, reminders 
 For agencies.
 
 Tools: Next.js, Supabase, n8n
+
+<img src="../assets/dashboards/walkflow-crm-dashboard.png" alt="WALKFLOW CRM Dashboard admin page in a browser window" width="720">
 
 ### Buddy AI LMS Dashboard
 
