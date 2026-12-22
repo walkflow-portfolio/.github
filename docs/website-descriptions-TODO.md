@@ -14,3 +14,5 @@ One short line per project. Not yet written. Do NOT paste placeholder text into 
   (existing approved text is already live in the README)
 8. **Sims Solution** (https://sims-solutions.vercel.app/): TODO: [DESCRIPTION TO BE PROVIDED]
 9. **WALKFLOW Website** (https://walkflow.tech/): TODO: [DESCRIPTION TO BE PROVIDED]
+10. **R&R Fitness** (https://headless-mhinpqrityf-walkflows-1409.wix-site-host.com/): TODO: [DESCRIPTION TO BE PROVIDED]
+  (temporary Wix address: replace the link when the real domain is live)
