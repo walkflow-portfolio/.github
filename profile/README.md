@@ -29,38 +29,61 @@ Searches 10+ sources every day, scores every result and sends an instant alert w
 
 Custom-built, fast, mobile-friendly websites, designed around what each business needs its visitors to do.
 
-### Autism Inclusive: community education organisation
-A website for three very different audiences (families, educators and community), with a searchable resource library and a workshop programme managed from one place.
-`Next.js` · `TypeScript` · `Tailwind CSS` · `Supabase`
-**[View live site](https://autism-inclusive.vercel.app/)**
-
-<p>
-  <img src="images/community-org-home.jpg" alt="Autism Inclusive website homepage" width="400">
-  <img src="images/community-org-workshops.jpg" alt="Autism Inclusive website workshops page" width="400">
-  <img src="images/community-org-mobile.jpg" alt="Autism Inclusive website on mobile" width="150">
-</p>
-
-### Happy Clinics: multi-service health clinic
-A calm, trustworthy clinic website that explains five areas of care and makes it easy to request an appointment, with all text and images managed from one content file.
-`Next.js` · `TypeScript` · `Tailwind CSS`
-**[View live site](https://happy-clinics.vercel.app/)**
-
-<p>
-  <img src="images/clinic-home.jpg" alt="Happy Clinics website homepage" width="400">
-  <img src="images/clinic-services.jpg" alt="Happy Clinics website services page" width="400">
-  <img src="images/clinic-mobile.jpg" alt="Happy Clinics website on mobile" width="150">
-</p>
-
-### QUES Consulting: business and financial consulting firm
+### QUES Consulting
 A site that explains four consulting services clearly, builds trust through a blog, and guides visitors through a booking flow, with an assistant chat widget.
 `Next.js` · `TypeScript` · `Tailwind CSS` · `Stripe` · `Claude API`
 **[View live site](https://ques-consulting.vercel.app/)**
 
-<p>
-  <img src="images/consulting-home.jpg" alt="QUES Consulting website homepage" width="400">
-  <img src="images/consulting-services.jpg" alt="QUES Consulting website services section" width="400">
-  <img src="images/consulting-mobile.jpg" alt="QUES Consulting website on mobile" width="150">
-</p>
+<img src="../assets/websites/ques-consulting.png" alt="QUES Consulting website homepage in a browser window" width="720">
+
+### Zoom
+**[View live site](https://zoom-11lr.vercel.app/)**
+
+<img src="../assets/websites/zoom.png" alt="Zoom website homepage in a browser window" width="720">
+
+### Happy Client
+A calm, trustworthy clinic website that explains five areas of care and makes it easy to request an appointment, with all text and images managed from one content file.
+`Next.js` · `TypeScript` · `Tailwind CSS`
+**[View live site](https://happy-clinics.vercel.app/)**
+
+<img src="../assets/websites/happy-client.png" alt="Happy Client website homepage in a browser window" width="720">
+
+### Younghall Beach Co
+**[View live site](https://youghall-beach-co.vercel.app/)**
+
+<img src="../assets/websites/younghall-beach-co.png" alt="Younghall Beach Co website homepage in a browser window" width="720">
+
+### Roofora
+**[View live site](https://roofora-rose.vercel.app/)**
+
+<img src="../assets/websites/roofora.png" alt="Roofora website homepage in a browser window" width="720">
+
+### Formera
+**[View live site](https://formera-sigma.vercel.app/)**
+
+<img src="../assets/websites/formera.png" alt="Formera website homepage in a browser window" width="720">
+
+### Autism Inclusive
+A website for three very different audiences (families, educators and community), with a searchable resource library and a workshop programme managed from one place.
+`Next.js` · `TypeScript` · `Tailwind CSS` · `Supabase`
+**[View live site](https://autism-inclusive.vercel.app/)**
+
+<img src="../assets/websites/autism-inclusive.png" alt="Autism Inclusive website homepage in a browser window" width="720">
+
+### Sims Solution
+**[View live site](https://sims-solutions.vercel.app/)**
+
+<img src="../assets/websites/sims-solution.png" alt="Sims Solution website homepage in a browser window" width="720">
+
+### WALKFLOW Website
+**[View live site](https://walkflow.tech/)**
+
+<img src="../assets/websites/walkflow-website.png" alt="WALKFLOW Website website homepage in a browser window" width="720">
+
+### R&R Fitness
+**[View live site](https://headless-mhinpqrityf-walkflows-1409.wix-site-host.com/)**
+
+<img src="../assets/websites/rr-fitness.png" alt="R&R Fitness website homepage in a browser window" width="720">
 
 ---
 
