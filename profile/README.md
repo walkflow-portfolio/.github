@@ -8,22 +8,6 @@ Get in touch: [walkflow.tech](https://walkflow.tech) · [LinkedIn](https://linke
 
 ---
 
-## Lead Capture & Follow-Up Automation
-
-### [AI Lead Generation System](https://github.com/walkflow-portfolio/ai-lead-generation-system)
-Finds businesses that need your service, scores every one Hot, Warm or Cold, automates outreach and sends follow-up reminders, all from one dashboard.
-`n8n` · `Supabase` · `Telegram` · `Next.js` · `TypeScript`
-
-### [Business Automation Suite](https://github.com/walkflow-portfolio/business-automation-suite)
-Captures website enquiries, follows up automatically, prevents double-bookings and alerts you when something fails. Includes a version built for a real-estate agency.
-`n8n` · `Gmail` · `Google Calendar` · `Supabase` · `Telegram`
-
-## Automation Tools
-
-### [JobHunt: Automated Opportunity Finder](https://github.com/walkflow-portfolio/job-hunt-automation)
-Searches 10+ sources every day, scores every listing and sends an instant alert when something worth acting on appears.
-`n8n` · `Supabase` · `Telegram` · `Next.js`
-
 ## Websites
 
 Custom-built, fast, mobile-friendly websites, designed around what each business needs its visitors to do.
