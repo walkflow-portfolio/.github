@@ -13,7 +13,6 @@ Get in touch: [walkflow.tech](https://walkflow.tech) · [LinkedIn](https://linke
 ### [AI Lead Generation System](https://github.com/walkflow-portfolio/ai-lead-generation-system)
 Finds businesses that need your service, scores every one Hot, Warm or Cold, automates outreach and sends follow-up reminders, all from one dashboard.
 `n8n` · `Supabase` · `Telegram` · `Next.js` · `TypeScript`
-**[Live demo (private)](https://gigly.walkflow.tech/)**: access is by one-time password. To view it, ask me for access via [walkflow.tech](https://walkflow.tech) or [LinkedIn](https://linkedin.com/in/walkflow).
 
 ### [Business Automation Suite](https://github.com/walkflow-portfolio/business-automation-suite)
 Captures website enquiries, follows up automatically, prevents double-bookings and alerts you when something fails. Includes a version built for a real-estate agency.
@@ -22,7 +21,7 @@ Captures website enquiries, follows up automatically, prevents double-bookings a
 ## Automation Tools
 
 ### [JobHunt: Automated Opportunity Finder](https://github.com/walkflow-portfolio/job-hunt-automation)
-Searches 10+ sources every day, scores every result and sends an instant alert when something worth acting on appears.
+Searches 10+ sources every day, scores every listing and sends an instant alert when something worth acting on appears.
 `n8n` · `Supabase` · `Telegram` · `Next.js`
 
 ## Websites
@@ -84,6 +83,120 @@ A website for three very different audiences (families, educators and community)
 **[View live site](https://headless-mhinpqrityf-walkflows-1409.wix-site-host.com/)**
 
 <img src="../assets/websites/rr-fitness.png" alt="R&R Fitness website homepage in a browser window" width="720">
+
+## Automations
+
+### Gigly Automation
+
+Six workflows for lead generation, error alerts and recovery, lead reminders, cold outreach, research and drafts, and notifications.
+
+Built for WALKFLOW's own team to find and contact service businesses.
+
+Tools: Telegram, email, Supabase
+
+<img src="../assets/automations/gigly-automation.png" alt="Gigly Automation lead generation workflow in n8n" width="720">
+
+### Content Creation Automation
+
+Prepares researched drafts for LinkedIn, Instagram, Facebook, TikTok, X and Medium every Monday, Wednesday and Friday. Sends them to the owner on Telegram before the posting time. Never publishes on its own.
+
+Tools: n8n, Telegram, Google Sheets, Google Drive, AI writing
+
+<img src="../assets/automations/content-creation-automation.png" alt="Content Creation Automation workflow in n8n" width="720">
+
+### WALKFLOW Automation
+
+Handles enquiries, bookings, follow-ups, reminders and failure alerts.
+
+For owners and leaders of service businesses, such as CEOs, managing directors, COOs, CFOs and marketing heads, who want more enquiries and less repetitive work.
+
+Tools: n8n, Gmail, Google Calendar, Google Sheets, Telegram, Brevo, Supabase
+
+<img src="../assets/automations/walkflow-automation.png" alt="WALKFLOW Automation workflow in n8n" width="720">
+
+### Roofing Automation (Sims Solution)
+
+AI handles insurance emails, approvals, a morning briefing, Housecall Pro sync, alert routing and voice commands.
+
+Tools: Gmail, Housecall Pro, Google Drive, Dropbox, Telegram, Supabase, OpenAI
+
+<img src="../assets/automations/roofing-automation.png" alt="Roofing Automation email workflow in n8n" width="720">
+
+### Real Estate Automation
+
+Moves a lead from first enquiry to viewing, matches enquiries to properties, runs follow-ups, and clears expired sessions.
+
+For real estate agents, house owners and customers.
+
+Tools: Gmail, Supabase
+
+<img src="../assets/automations/real-estate-automation.png" alt="Real Estate Automation workflow in n8n" width="720">
+
+## Dashboards
+
+### Gigly Dashboard
+
+Finds businesses, scores them Hot, Warm or Cold, and reviews outreach drafts before they are sent.
+
+Built for WALKFLOW's own team to find and contact service businesses.
+
+Features: finding and scoring leads, writing and tracking outreach
+
+Tools: n8n, Supabase, Telegram, Next.js, TypeScript
+
+<img src="../assets/dashboards/gigly-dashboard.png" alt="Gigly Dashboard sign-in page in a browser window" width="720">
+
+### PushPosts Dashboard
+
+Builds a business profile from a website or description, then writes drafts for each platform that the owner edits and approves.
+
+For small businesses.
+
+Features: profile building, per-platform drafts, calendar and editor
+
+Tools: Next.js 16, React 19, TypeScript, Tailwind CSS 4, Framer Motion, Lucide, SQLite, Claude (Anthropic) or OpenAI for drafts, Tavily for optional research, fal.ai for images and video, Docker, Caddy, GitHub
+
+<img src="../assets/dashboards/pushposts-dashboard.png" alt="PushPosts home page in a browser window" width="720">
+
+### WALKFLOW CRM Dashboard
+
+A private dashboard for leads, clients, projects in phases, payments, reminders and care plans.
+
+For agencies.
+
+Tools: Next.js, Supabase, n8n
+
+<img src="../assets/dashboards/walkflow-crm-dashboard.png" alt="WALKFLOW CRM Dashboard admin page in a browser window" width="720">
+
+### Buddy AI LMS Dashboard
+
+A tutoring website plus a learning platform with five role dashboards (admin, parent, learner, tutor, sponsor). Parents buy lesson packages and admins confirm lessons.
+
+Tools: HTML, CSS, JavaScript
+
+<img src="../assets/dashboards/buddy-lms-dashboard.png" alt="Buddy AI LMS admin dashboard in a browser window" width="720">
+
+### Sims Solution Center Dashboard
+
+AI prepares emails and claim updates, and nothing is sent until the owner approves. Alerts are sorted as Critical, High or Routine, and every action is logged.
+
+For a roofing business owner.
+
+Tools: Gmail, Housecall Pro, Google Drive, Dropbox, Supabase, OpenAI, Telegram
+
+<img src="../assets/dashboards/sims-command-center.png" alt="Sims Solution Center Dashboard sign-in page in a browser window" width="720">
+
+## Web App
+
+### Finla Web App
+
+Helps small South African businesses get their financial admin ready for funding.
+
+Features: landing page, one-question-per-page sign-up, a dashboard that asks for documents
+
+Tools: Next.js, TypeScript, Tailwind, Framer Motion, Recharts
+
+<img src="../assets/web-app/finla.png" alt="Finla Web App home page in a browser window" width="720">
 
 ---
 
